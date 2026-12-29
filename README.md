@@ -19,7 +19,7 @@ The main objective of this project is to improve operational efficiency, reduce 
 
 | Sr. No. | Name | Role / Responsibility |
 |:---:|---|---|
-| 1 | **Prem Hinge** | 👑 Team Leader |
+| 1 | **Prem Hinge** |  Team Leader |
 | 2 | **Gaurav Gadekar** | Quality Control Management |
 | 3 | **Niraj Kohali** | Inventory Management |
 | 4 | **Aditya Upadhye** | Production Management |
